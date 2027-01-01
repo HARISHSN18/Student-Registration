@@ -1,21 +1,30 @@
 # Student Registration System
 
-A simple web-based Student Registration System developed as part of my Full Stack Development Internship.
+A web-based Student Registration System developed as part of my Full Stack Development Internship at Cognifyz Technologies.
 
 ## Technologies Used
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - Node.js
 - Express.js
 - EJS
 
 ## Features
-- Student registration form
-- Collects name, email, phone number, and course
-- Server-side form handling using Express.js
-- Dynamic success page using EJS
-- Displays submitted student details
+
+### Task 1 – Basic Server Interaction
+- Student registration form.
+- Collects name, email, phone number, and course.
+- Server-side form handling using Express.js.
+- Dynamic success page using EJS.
+
+### Task 2 – Form Validation and Server-Side Storage
+- JavaScript client-side validation.
+- Express.js server-side validation.
+- Password confirmation.
+- Temporary server-side student storage.
+- Dynamic registered students table.
+- Navigation between pages.
 
 ## Installation and Setup
 
@@ -23,24 +32,22 @@ A simple web-based Student Registration System developed as part of my Full Stac
 
    `git clone https://github.com/HARISHSN18/Student-Registration.git`
 
-2. Open the project folder:
-
-   `cd Student-Registration`
-
-3. Install dependencies:
+2. Install dependencies:
 
    `npm install`
 
-4. Start the server:
+3. Start the server:
 
    `node server.js`
 
-5. Open your browser:
+4. Open your browser:
 
    `http://localhost:3001`
 
-## Internship Task
+## Internship
+
 Cognifyz Technologies – Full Stack Development Internship
 
-## Developed By
+## Developer
+
 Harish S N
